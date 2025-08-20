@@ -17,15 +17,15 @@ I built an end-to-end analytics project that ingests raw ecommerce orders, clean
 
 **Live version:**  
 
-[Dashboard 1: Business Performance Dashboard – Revenue, Customers & Transactions](https://public.tableau.com/app/profile/sailesh.dwivedy1532/viz/Online_Retail_Cohorts_Public_17555777936280/CustomerRetentionBehaviorDashboard) ·
+[Dashboard 1: Business Performance Dashboard – Revenue, Customers & Transactions](https://public.tableau.com/app/profile/sweta.pati7299/viz/BusinessPerformanceDashboard-RevenueCustomersTransactions/BusinessPerformanceDashboard#1) ·
 
-[![Dashboard 1: Business Performance Dashboard – Revenue, Customers & Transactions](tableau/screenshots/dashboard1.png)](https://public.tableau.com/app/profile/sailesh.dwivedy1532/viz/Online_Retail_Cohorts_Public_17555777936280/CustomerRetentionBehaviorDashboard)
+[![Dashboard 1: Business Performance Dashboard – Revenue, Customers & Transactions](https://public.tableau.com/app/profile/sweta.pati7299/viz/BusinessPerformanceDashboard-RevenueCustomersTransactions/BusinessPerformanceDashboard#1)
 
 ---
 
-[Dashboard 2: Customer Retention & Behavior Dashboard – Cohorts, Mix & Revenue](https://public.tableau.com/app/profile/sailesh.dwivedy1532/viz/Online_Retail_Cohorts_Public_17555777936280/CustomerRetentionBehaviorDashboard)
+[Dashboard 2: Customer Retention & Behavior Dashboard – Cohorts, Mix & Revenue](https://public.tableau.com/app/profile/sweta.pati7299/viz/BusinessPerformanceDashboard-RevenueCustomersTransactions/BusinessPerformanceDashboard#1)
 
-[![Dashboard 2: Customer Retention & Behavior Dashboard – Cohorts, Mix & Revenue](tableau/screenshots/dashboard2.png)](https://public.tableau.com/app/profile/sailesh.dwivedy1532/viz/Online_Retail_Cohorts_Public_17555777936280/CustomerRetentionBehaviorDashboard)
+[![Dashboard 2: Customer Retention & Behavior Dashboard – Cohorts, Mix & Revenue](https://public.tableau.com/app/profile/sweta.pati7299/viz/BusinessPerformanceDashboard-RevenueCustomersTransactions/BusinessPerformanceDashboard#1)
 
 ---
 
