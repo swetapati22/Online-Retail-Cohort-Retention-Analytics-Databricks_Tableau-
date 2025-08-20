@@ -23,7 +23,7 @@ I built an end-to-end analytics project that ingests raw ecommerce orders, clean
 ---
 
 [Dashboard 2: Customer Retention & Behavior Dashboard – Cohorts, Mix & Revenue](https://public.tableau.com/app/profile/sweta.pati7299/viz/BusinessPerformanceDashboard-RevenueCustomersTransactions/BusinessPerformanceDashboard#1)
-![Dashboard 1](/tableau/screenshots/dashboard1.png)
+![Dashboard 1](/tableau/screenshots/dashboard2.png)
 
 ---
 
