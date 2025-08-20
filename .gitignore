@@ -1,0 +1,36 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+secrets*.json
+databricks_config.json
+
+# Tableau
+*.hyper
+*.twbx
+*.twb~*
+
+# Local data exports / large artifacts
+sql/data_exports/
+sql/DBC_Files/
+sql/HTML_Files/
+# sql/Notebook_Files/
+
+
+# Local doc 
+docs/demo_script.md
+
+# Allow plain .twb (XML, small) if you want to keep the workbook structure
+!**/*.twb
